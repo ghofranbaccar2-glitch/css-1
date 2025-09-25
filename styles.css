@@ -1,0 +1,79 @@
+/* Base Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #222;
+    padding: 1rem;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+.nav-list li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-list li a:hover {
+    text-decoration: underline;
+}
+
+/* Section Styling */
+section {
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Section Backgrounds */
+.home {
+    background-color: #e3f2fd;
+}
+
+.about {
+    background-color: #fffde7;
+}
+
+.work {
+    background-color: #fce4ec;
+}
+
+.resume {
+    background-color: #ede7f6;
+}
+
+.contact {
+    background-color: #e8f5e9;
+}
+
+/* Forms */
+form input, form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Footer link */
+a[href="#home"] {
+    display: block;
+    text-align: center;
+    margin: 2rem 0;
+    color: #1565c0;
+    font-weight: bold;
+}
